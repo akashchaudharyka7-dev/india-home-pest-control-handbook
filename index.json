@@ -1,0 +1,50 @@
+{
+  "repository": "india-home-pest-control-handbook",
+  "guideCount": 6,
+  "totalWords": 1738,
+  "region": "India & Delhi NCR",
+  "guides": [
+    {
+      "order": 1,
+      "file": "guides/01-seasonal-pest-calendar-north-india.md",
+      "title": "Seasonal Pest Calendar for North Indian Homes (Summer, Monsoon & Winter)",
+      "topic": "seasonal pest calendar India",
+      "words": 337
+    },
+    {
+      "order": 2,
+      "file": "guides/02-recognizing-early-termite-signs.md",
+      "title": "Early Warning Signs of Termites in Indian Apartments and Independent Houses",
+      "topic": "early signs of termites India",
+      "words": 315
+    },
+    {
+      "order": 3,
+      "file": "guides/03-modular-kitchen-cockroach-prevention.md",
+      "title": "Keeping Indian Modular Kitchens Cockroach-Free Without Heavy Sprays",
+      "topic": "modular kitchen cockroach prevention",
+      "words": 253
+    },
+    {
+      "order": 4,
+      "file": "guides/04-bed-bug-inspection-and-travel-safety.md",
+      "title": "Bed Bug Prevention for Travellers, Tenants, and Urban Apartments",
+      "topic": "bed bug prevention India",
+      "words": 254
+    },
+    {
+      "order": 5,
+      "file": "guides/05-rodent-and-mosquito-exclusion-basics.md",
+      "title": "Rodent Exclusion and Mosquito Source Reduction: Two High-Impact Habits",
+      "topic": "rodent and mosquito prevention India",
+      "words": 249
+    },
+    {
+      "order": 6,
+      "file": "guides/06-how-to-evaluate-a-pest-control-provider.md",
+      "title": "How to Evaluate a Pest Control Provider in India: A Practical Checklist",
+      "topic": "choose pest control company India",
+      "words": 330
+    }
+  ]
+}
