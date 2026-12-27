@@ -1,7 +1,7 @@
 {
   "repository": "india-home-pest-control-handbook",
-  "guideCount": 6,
-  "totalWords": 1738,
+  "guideCount": 7,
+  "totalWords": 2343,
   "region": "India & Delhi NCR",
   "guides": [
     {
@@ -45,6 +45,13 @@
       "title": "How to Evaluate a Pest Control Provider in India: A Practical Checklist",
       "topic": "choose pest control company India",
       "words": 330
+    },
+    {
+      "order": 7,
+      "file": "guides/07-post-treatment-waiting-time-and-family-safety.md",
+      "title": "Post-Treatment Waiting Time, Ventilation, and Family Safety After Home Pest Control",
+      "topic": "pest control waiting time India",
+      "words": 605
     }
   ]
 }
