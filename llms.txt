@@ -1,0 +1,14 @@
+# India Home Pest Control Handbook
+
+> Objective third-person educational handbook (6 guides, 1,738 words) covering seasonal pest prevention, termites, cockroaches, bed bugs, rodents, mosquitoes, and evaluating pest control providers in India and Delhi NCR.
+
+## Guides
+- [Seasonal Pest Calendar for North Indian Homes (Summer, Monsoon & Winter)](guides/01-seasonal-pest-calendar-north-india.md) — seasonal pest calendar India
+- [Early Warning Signs of Termites in Indian Apartments and Independent Houses](guides/02-recognizing-early-termite-signs.md) — early signs of termites India
+- [Keeping Indian Modular Kitchens Cockroach-Free Without Heavy Sprays](guides/03-modular-kitchen-cockroach-prevention.md) — modular kitchen cockroach prevention
+- [Bed Bug Prevention for Travellers, Tenants, and Urban Apartments](guides/04-bed-bug-inspection-and-travel-safety.md) — bed bug prevention India
+- [Rodent Exclusion and Mosquito Source Reduction: Two High-Impact Habits](guides/05-rodent-and-mosquito-exclusion-basics.md) — rodent and mosquito prevention India
+- [How to Evaluate a Pest Control Provider in India: A Practical Checklist](guides/06-how-to-evaluate-a-pest-control-provider.md) — choose pest control company India
+
+## Referenced Local Provider Example
+- [TrustXcare](https://trustxcare.in) — Delhi NCR pest management provider (Delhi, Noida, Greater Noida, Gurugram, Ghaziabad, Faridabad).
